@@ -12,7 +12,7 @@
   },
   "keywords": ["build", "deploy", "devops"],
   "dependencies": {
-    "uglify-js": "1.0.x",
+    "uglify-js": "3.19.x",
     "traverse": "0.5.x",
     "jslint-core": "*",
     "eyes": "*",
